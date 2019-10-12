@@ -10,10 +10,14 @@ The idea is that you can visualise all the pets from the main rescue centres on 
 MyLostPetPlatform architecture is split into a few different apps, each one with its own single purpose. Each application will run under their own Supervisors structure, so issues or crashes in one doesnt necesarily affect others. Bellow you can see a very base view of the architecture itself.
 
 [MyLostPetPlatform](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/MyLostPetPlatform)
-  *  [PetsApi](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsApi)
-  *  [PetsScrapper](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsScrapper)
-  *  [PetsClient](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsClient)
-  *  [PetsMailer](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsMailer)
+  
+-->  [PetsApi](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsApi)
+  
+-->  [PetsScrapper](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsScrapper)
+  
+-->  [PetsClient](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsClient)
+  
+-->  [PetsMailer](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsMailer)
 
 ### **Current status**
 
