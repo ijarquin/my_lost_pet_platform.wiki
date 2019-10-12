@@ -1,3 +1,3 @@
-# **Functionality**
+### **Functionality**
 
 Currently under construction
