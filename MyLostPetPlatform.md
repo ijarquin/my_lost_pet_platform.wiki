@@ -7,7 +7,7 @@ The platform will allow users to upload information about missing pets or pets t
 The idea is that you can visualise all the pets from the main rescue centres on Gran Canaria as well as other pets introduces by anonymous users. You will also be able to contact user to request information about the pets through the app.
 
 ### **Architecture**
-MyLostPetPlatform architecture is split into a few different apps, each one with its own single purpose.
+MyLostPetPlatform architecture is split into a few different apps, each one with its own single purpose. Each application will run under their own Supervisors structure, so issues or crashes in one doesnt necesarily affect others.
 
 [MyLostPetPlatform](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/MyLostPetPlatform)
   *  [PetsApi](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsApi)
