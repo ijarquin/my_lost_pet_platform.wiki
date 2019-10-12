@@ -4,4 +4,6 @@ PetsScraper is an application designed to retreive pets from the two main websit
 
 ### **Architecture**
 
+### **Current status**
+
 Currently under construction
