@@ -4,7 +4,7 @@ MyLostPetPlatform is an umbrella app application that contains a few other appli
 
 The platform will allow users to upload information about missing pets or pets that are currently looking for a new home. The application will also scrape the two main animal rescue websites in Gran Canaria so we can show information about those animals that are also looking for a new home.
 
-The idea is that you can visualise all the pets from the main rescue centres on Gran Canaria as well as other pets introduces by anonymous users. You will also be able to contact user to request information about the pets through the app.
+The idea is that you can visualise all the pets from the main rescue centres on Gran Canaria as well as other pets introduces by anonymous users. You will also be able to contact user to request information about the pets through the app. On the list description bellow you can see a diagram of the architecture itself.
 
 ### **Architecture**
 MyLostPetPlatform architecture is split into a few different apps, each one with its own single purpose. Each application will run under their own Supervisors structure, so issues or crashes in one doesnt necesarily affect others.
