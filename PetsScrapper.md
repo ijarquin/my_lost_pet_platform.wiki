@@ -6,6 +6,7 @@ PetsScraper is an application designed to retreive pets from the two main websit
 The app will contain 2 main scrapers
 * AlbergueBanaderos
 * AlbergueCetaIngenio
+
 Each one of this two scraper will be controlled by its own supervisor so the crash on one of them will never affect the other.
 
 ### **Current status**
