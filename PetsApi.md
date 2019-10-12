@@ -3,5 +3,3 @@
 ### **Architecture**
 
 ### **Current status**
-
-Under construction
