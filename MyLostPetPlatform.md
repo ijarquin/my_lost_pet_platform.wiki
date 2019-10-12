@@ -1,6 +1,8 @@
 ### **Design and Behaviour**
 
-MyLostPetPlatform is an umbrella app application that contains a few applications. The idea is that you can visualize all the pets from the main rescue centres on Gran Canaria as well as other pets introduces by anonymous users. You will also be able to contact user to request information about the pets through the app
+MyLostPetPlatform is an umbrella app application that contains a few other applications with the purpose to serve as a single point of reference for all the pet lost in Canary Island(In the future the functionality will be extended to national and international territories).
+
+The idea is that you can visualise all the pets from the main rescue centres on Gran Canaria as well as other pets introduces by anonymous users. You will also be able to contact user to request information about the pets through the app
 
 ### **Architecture**
 [MyLostPetPlatform](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/MyLostPetPlatform)
