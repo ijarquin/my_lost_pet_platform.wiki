@@ -11,13 +11,13 @@ MyLostPetPlatform architecture is split into a few different apps, each one with
 
 [MyLostPetPlatform](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/MyLostPetPlatform)
   
--->  [PetsApi](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsApi)
+    -->  [PetsApi](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsApi)
   
--->  [PetsScrapper](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsScrapper)
+    -->  [PetsScrapper](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsScrapper)
   
--->  [PetsClient](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsClient)
+    -->  [PetsClient](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsClient)
   
--->  [PetsMailer](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsMailer)
+    -->  [PetsMailer](https://github.com/isaacjarquin/my_lost_pet_platform/wiki/PetsMailer)
 
 ### **Current status**
 
